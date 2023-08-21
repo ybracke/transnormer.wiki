@@ -8,6 +8,10 @@ Welcome to the transnormer wiki!
 
 [Pad](https://pad.gwdg.de/hiBZIbweSQ-3IoDanWXLUw#)
 
+# Discussion of normalization details (TODO: join with previous)
+
+[Pad](https://pad.gwdg.de/KEg0QOHJQUyH5wyyANxHBQ#)
+
 # Research
 
 [Pad](https://pad.gwdg.de/ZuzUFlF5SwujRYkvSNFCLA#)
