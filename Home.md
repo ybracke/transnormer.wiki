@@ -4,7 +4,11 @@ Welcome to the transnormer wiki!
 
 [Pad](https://pad.gwdg.de/nO56eXaHTxOgbQFqb-ke3g#)
 
-# Normalization guidelines
+# Entwurf für Normalisierungsrichtlinien Text+ (in German)
+
+[Pad](https://pad.gwdg.de/smWGiyJhSVmMVU6o1uGOlg?view)
+
+# Guidelines for normalization of other projects
 
 [Pad](https://pad.gwdg.de/hiBZIbweSQ-3IoDanWXLUw#)
 
