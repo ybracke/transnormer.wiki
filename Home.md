@@ -16,12 +16,13 @@ Welcome to the transnormer wiki!
 
 (TODO: join with previous)
 
-# Hyperparameter tuning
-
-[Pad](https://pad.gwdg.de/voN43VoJSiSp5k27pgRBjA#)
 
 [Pad](https://pad.gwdg.de/KEg0QOHJQUyH5wyyANxHBQ#)
 
 # Research
 
 [Pad](https://pad.gwdg.de/ZuzUFlF5SwujRYkvSNFCLA#)
+
+# Hyperparameter tuning
+
+[Pad](https://pad.gwdg.de/voN43VoJSiSp5k27pgRBjA#)
