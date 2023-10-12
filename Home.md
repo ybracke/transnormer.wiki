@@ -1,9 +1,5 @@
 Welcome to the transnormer wiki!
 
-# Error analysis
-
-[Pad](https://pad.gwdg.de/nO56eXaHTxOgbQFqb-ke3g#)
-
 # Entwurf für Normalisierungsrichtlinien Text+ (in German)
 
 [Pad](https://pad.gwdg.de/smWGiyJhSVmMVU6o1uGOlg?view)
@@ -16,7 +12,6 @@ Welcome to the transnormer wiki!
 
 (TODO: join with previous)
 
-
 [Pad](https://pad.gwdg.de/KEg0QOHJQUyH5wyyANxHBQ#)
 
 # Research
@@ -26,3 +21,7 @@ Welcome to the transnormer wiki!
 # Hyperparameter tuning
 
 [Pad](https://pad.gwdg.de/voN43VoJSiSp5k27pgRBjA#)
+
+# Error analysis
+
+[Pad](https://pad.gwdg.de/nO56eXaHTxOgbQFqb-ke3g#)
