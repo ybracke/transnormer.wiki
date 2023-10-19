@@ -18,7 +18,7 @@ Welcome to the transnormer wiki!
 
 [Pad](https://pad.gwdg.de/ZuzUFlF5SwujRYkvSNFCLA#)
 
-# Hyperparameter tuning
+# Hyperparameters and speed
 
 [Pad](https://pad.gwdg.de/voN43VoJSiSp5k27pgRBjA#)
 
