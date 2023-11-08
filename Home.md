@@ -25,3 +25,7 @@ Welcome to the transnormer wiki!
 # Error analysis
 
 [Pad](https://pad.gwdg.de/nO56eXaHTxOgbQFqb-ke3g#)
+
+# Getting gold data
+
+[Pad](https://pad.gwdg.de/gLCiYTQRSzOleWF81uxaLw?view)
