@@ -26,6 +26,10 @@ Welcome to the transnormer wiki!
 
 [Pad](https://pad.gwdg.de/nO56eXaHTxOgbQFqb-ke3g#)
 
+# Model analysis
+
+[Pad](https://pad.gwdg.de/XBeFd-sDR_KV_AmRuZ910g#)
+
 # Getting gold data
 
 [Pad](https://pad.gwdg.de/gLCiYTQRSzOleWF81uxaLw?view)
